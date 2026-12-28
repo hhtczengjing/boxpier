@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Xcode
+DerivedData/
+build/
+dist/
+xcuserdata/
+*.xcuserstate
+
+# XcodeGen 生成的工程文件(`xcodegen generate` 重新生成)
+*.xcodeproj/
+
+# 编译器中间产物
+*.o
+*.d
+*.swiftdeps
+*.swiftdeps~
+*.swiftmodule
+*.swiftinterface

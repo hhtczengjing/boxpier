@@ -1,0 +1,50 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+  <linearGradient id="bg" x1="214" y1="160" x2="810" y2="864" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#1D4ED8"/>
+    <stop offset="0.55" stop-color="#1E40AF"/>
+    <stop offset="1" stop-color="#0E7490"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(704 282) rotate(128) scale(390)" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#38BDF8" stop-opacity="0.28"/>
+    <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="dockShadow" x="60" y="70" width="904" height="920" filterUnits="userSpaceOnUse">
+    <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#0F172A" flood-opacity="0.22"/>
+  </filter>
+  <clipPath id="innerClip"><rect x="0" y="0" width="1024" height="1024"/></clipPath>
+</defs>
+<rect width="1024" height="1024" fill="url(#bg)"/>
+
+
+<g clip-path="url(#innerClip)">
+  <rect x="138" y="138" width="748" height="748" fill="url(#glow)"/>
+  <circle cx="286" cy="300" r="86" stroke="#7DD3FC" stroke-opacity="0.10" stroke-width="14"/>
+  <circle cx="742" cy="730" r="88" stroke="#A5F3FC" stroke-opacity="0.07" stroke-width="14"/>
+</g>
+
+<g transform="translate(512 512) scale(0.82) translate(-512 -512)">
+
+<ellipse cx="512" cy="424" rx="148" ry="138" fill="#5B6472"/>
+<circle cx="398" cy="326" r="34" fill="#454D59"/>
+<circle cx="626" cy="326" r="34" fill="#454D59"/>
+<circle cx="452" cy="420" r="48" fill="none" stroke="#67E8F9" stroke-width="16"/>
+<circle cx="572" cy="420" r="48" fill="none" stroke="#67E8F9" stroke-width="16"/>
+<path d="M500 420H524" stroke="#67E8F9" stroke-width="14" stroke-linecap="round"/>
+<circle cx="452" cy="420" r="14" fill="#111827"/>
+<circle cx="572" cy="420" r="14" fill="#111827"/>
+<ellipse cx="512" cy="478" rx="34" ry="24" fill="#F9A8D4"/>
+<path d="M430 500L372 490M430 520L374 532M594 500L652 490M594 520L650 532" stroke="#D1D5DB" stroke-width="8" stroke-linecap="round" opacity="0.75"/>
+
+
+<rect x="306" y="548" width="412" height="222" rx="54" fill="#FFFFFF"/>
+<path d="M306 612H718" stroke="#BFDBFE" stroke-width="18"/>
+<rect x="470" y="548" width="84" height="222" fill="#38BDF8" opacity="0.90"/>
+
+
+<ellipse cx="394" cy="552" rx="46" ry="27" fill="#454D59"/>
+<ellipse cx="630" cy="552" rx="46" ry="27" fill="#454D59"/>
+
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="box" x1="356" y1="260" x2="674" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DBEAFE"/>
+    </linearGradient>
+    <linearGradient id="tape" x1="474" y1="260" x2="550" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="312" y="260" width="400" height="340" rx="54" fill="url(#box)"/>
+  <path d="M312 370H712" stroke="#BFDBFE" stroke-width="22"/>
+  <rect x="474" y="260" width="76" height="340" fill="url(#tape)"/>
+  <rect x="566" y="454" width="104" height="18" rx="9" fill="#93C5FD"/>
+  <rect x="566" y="494" width="72" height="18" rx="9" fill="#BFDBFE"/>
+
+  <path d="M278 646H746" stroke="#0891B2" stroke-width="30" stroke-linecap="round"/>
+  <path d="M352 664V734" stroke="#0E7490" stroke-width="24" stroke-linecap="round" opacity="0.82"/>
+  <path d="M672 664V734" stroke="#0E7490" stroke-width="24" stroke-linecap="round" opacity="0.82"/>
+
+  <path d="M286 770C338 742 390 742 442 770C494 798 546 798 598 770C650 742 702 742 754 770" stroke="#67E8F9" stroke-opacity="0.72" stroke-width="22" stroke-linecap="round"/>
+  <path d="M354 824C394 804 434 804 474 824C514 844 554 844 594 824C634 804 674 804 714 824" stroke="#67E8F9" stroke-opacity="0.38" stroke-width="18" stroke-linecap="round"/>
+</svg>
