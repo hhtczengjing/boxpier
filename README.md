@@ -1,6 +1,6 @@
 # BoxPier
 
-![BoxPier](brand/boxpier-icon-1024.png)
+![BoxPier](brand/boxpier-banner-2880.png)
 
 iOS 沙盒浏览、文件传输与备份恢复工具链。macOS 桌面客户端通过 USB(Peertalk)/ WebSocket 连接集成了 SDK 的 iOS App，实现 App 沙盒浏览、文件下载与还原、SQLite 快照预览和整包备份恢复。
 
